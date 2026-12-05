@@ -1,0 +1,1 @@
+{"seed":42,"epochs":60,"patience":8,"batch_size":32,"train_fraction":0.70,"validation_fraction":0.15,"delay_days":180,"drift_threshold":3.0,"mae_ratio_threshold":1.5,"min_drift_samples":14,"latency_ms_threshold":5000}

@@ -1,0 +1,7 @@
+# Recommended Python 3.11 or 3.12. TensorFlow is the production/course backend.
+tensorflow==2.18.1
+keras>=3.8,<4
+numpy>=1.26,<2.1
+pandas>=2.2,<3
+pytest>=8,<9
+ruff>=0.9,<1
